@@ -6,3 +6,4 @@
 * [**onway** - изменение статуса "в пути/на месте"](https://github.com/rjhdby/motocitizen/wiki/onway)
 * [**changeState** - изменение статуса инцидента](https://github.com/rjhdby/motocitizen/wiki/changeState)
 * [**registerGCM** - регистрация мобильного устройства для получения пушей](https://github.com/rjhdby/motocitizen/wiki/registerGCM)
+* [**ban** - понижение роли пользователя до readonly](https://github.com/rjhdby/motocitizen/wiki/ban)
